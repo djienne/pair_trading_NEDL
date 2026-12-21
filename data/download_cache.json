@@ -1,0 +1,198 @@
+{
+  "AAVEUSDT_1d": {
+    "last_download": 1769717003.8268635,
+    "last_download_dt": "2026-01-29T21:03:23"
+  },
+  "ACUUSDT_1d": {
+    "last_download": 1769717004.4055421,
+    "last_download_dt": "2026-01-29T21:03:24"
+  },
+  "ADAUSDT_1d": {
+    "last_download": 1769717005.719131,
+    "last_download_dt": "2026-01-29T21:03:25"
+  },
+  "ASTERUSDT_1d": {
+    "last_download": 1769717006.2572775,
+    "last_download_dt": "2026-01-29T21:03:26"
+  },
+  "AVAXUSDT_1d": {
+    "last_download": 1769717007.4836934,
+    "last_download_dt": "2026-01-29T21:03:27"
+  },
+  "AXSUSDT_1d": {
+    "last_download": 1769717008.7599351,
+    "last_download_dt": "2026-01-29T21:03:28"
+  },
+  "BCHUSDT_1d": {
+    "last_download": 1769717010.1287715,
+    "last_download_dt": "2026-01-29T21:03:30"
+  },
+  "BIRBUSDT_1d": {
+    "last_download": 1769717010.6795235,
+    "last_download_dt": "2026-01-29T21:03:30"
+  },
+  "BNBUSDT_1d": {
+    "last_download": 1769717011.992381,
+    "last_download_dt": "2026-01-29T21:03:31"
+  },
+  "BTCUSDT_1d": {
+    "last_download": 1769717013.286535,
+    "last_download_dt": "2026-01-29T21:03:33"
+  },
+  "BULLAUSDT_1d": {
+    "last_download": 1769717013.817446,
+    "last_download_dt": "2026-01-29T21:03:33"
+  },
+  "CRVUSDT_1d": {
+    "last_download": 1769717015.1560867,
+    "last_download_dt": "2026-01-29T21:03:35"
+  },
+  "DASHUSDT_1d": {
+    "last_download": 1769717016.4652317,
+    "last_download_dt": "2026-01-29T21:03:36"
+  },
+  "DOGEUSDT_1d": {
+    "last_download": 1769717017.7185688,
+    "last_download_dt": "2026-01-29T21:03:37"
+  },
+  "DOTUSDT_1d": {
+    "last_download": 1769717019.013727,
+    "last_download_dt": "2026-01-29T21:03:39"
+  },
+  "ENAUSDT_1d": {
+    "last_download": 1769717019.5129528,
+    "last_download_dt": "2026-01-29T21:03:39"
+  },
+  "ENSOUSDT_1d": {
+    "last_download": 1769717020.0141327,
+    "last_download_dt": "2026-01-29T21:03:40"
+  },
+  "ETHUSDT_1d": {
+    "last_download": 1769717021.359301,
+    "last_download_dt": "2026-01-29T21:03:41"
+  },
+  "FARTCOINUSDT_1d": {
+    "last_download": 1769717021.9204316,
+    "last_download_dt": "2026-01-29T21:03:41"
+  },
+  "FILUSDT_1d": {
+    "last_download": 1769717023.2265503,
+    "last_download_dt": "2026-01-29T21:03:43"
+  },
+  "FOGOUSDT_1d": {
+    "last_download": 1769717023.7855263,
+    "last_download_dt": "2026-01-29T21:03:43"
+  },
+  "GWEIUSDT_1d": {
+    "last_download": 1769717024.3043132,
+    "last_download_dt": "2026-01-29T21:03:44"
+  },
+  "HYPEUSDT_1d": {
+    "last_download": 1769717024.832955,
+    "last_download_dt": "2026-01-29T21:03:44"
+  },
+  "IPUSDT_1d": {
+    "last_download": 1769717025.342523,
+    "last_download_dt": "2026-01-29T21:03:45"
+  },
+  "JTOUSDT_1d": {
+    "last_download": 1769717025.8995883,
+    "last_download_dt": "2026-01-29T21:03:45"
+  },
+  "KITEUSDT_1d": {
+    "last_download": 1769717026.419972,
+    "last_download_dt": "2026-01-29T21:03:46"
+  },
+  "LINKUSDT_1d": {
+    "last_download": 1769717027.8194213,
+    "last_download_dt": "2026-01-29T21:03:47"
+  },
+  "LITUSDT_1d": {
+    "last_download": 1769717028.3720908,
+    "last_download_dt": "2026-01-29T21:03:48"
+  },
+  "LTCUSDT_1d": {
+    "last_download": 1769717029.7931461,
+    "last_download_dt": "2026-01-29T21:03:49"
+  },
+  "NEARUSDT_1d": {
+    "last_download": 1769717031.1555843,
+    "last_download_dt": "2026-01-29T21:03:51"
+  },
+  "PAXGUSDT_1d": {
+    "last_download": 1769717031.680097,
+    "last_download_dt": "2026-01-29T21:03:51"
+  },
+  "PIPPINUSDT_1d": {
+    "last_download": 1769717032.1851118,
+    "last_download_dt": "2026-01-29T21:03:52"
+  },
+  "PLAYUSDT_1d": {
+    "last_download": 1769717032.688806,
+    "last_download_dt": "2026-01-29T21:03:52"
+  },
+  "PUMPUSDT_1d": {
+    "last_download": 1769717033.1933804,
+    "last_download_dt": "2026-01-29T21:03:53"
+  },
+  "QUSDT_1d": {
+    "last_download": 1769717033.7191408,
+    "last_download_dt": "2026-01-29T21:03:53"
+  },
+  "RIVERUSDT_1d": {
+    "last_download": 1769717034.250322,
+    "last_download_dt": "2026-01-29T21:03:54"
+  },
+  "SENTUSDT_1d": {
+    "last_download": 1769717034.7677948,
+    "last_download_dt": "2026-01-29T21:03:54"
+  },
+  "SOLUSDT_1d": {
+    "last_download": 1769717036.0438995,
+    "last_download_dt": "2026-01-29T21:03:56"
+  },
+  "SOMIUSDT_1d": {
+    "last_download": 1769717036.5523684,
+    "last_download_dt": "2026-01-29T21:03:56"
+  },
+  "STABLEUSDT_1d": {
+    "last_download": 1769717037.0340538,
+    "last_download_dt": "2026-01-29T21:03:57"
+  },
+  "SUIUSDT_1d": {
+    "last_download": 1769717037.5565343,
+    "last_download_dt": "2026-01-29T21:03:57"
+  },
+  "TAOUSDT_1d": {
+    "last_download": 1769717038.0999217,
+    "last_download_dt": "2026-01-29T21:03:58"
+  },
+  "UNIUSDT_1d": {
+    "last_download": 1769717039.3711553,
+    "last_download_dt": "2026-01-29T21:03:59"
+  },
+  "VIRTUALUSDT_1d": {
+    "last_download": 1769717039.8590395,
+    "last_download_dt": "2026-01-29T21:03:59"
+  },
+  "WIFUSDT_1d": {
+    "last_download": 1769717040.3655832,
+    "last_download_dt": "2026-01-29T21:04:00"
+  },
+  "WLDUSDT_1d": {
+    "last_download": 1769717040.8907485,
+    "last_download_dt": "2026-01-29T21:04:00"
+  },
+  "XPLUSDT_1d": {
+    "last_download": 1769717041.4248245,
+    "last_download_dt": "2026-01-29T21:04:01"
+  },
+  "XRPUSDT_1d": {
+    "last_download": 1769717042.7870166,
+    "last_download_dt": "2026-01-29T21:04:02"
+  },
+  "ZECUSDT_1d": {
+    "last_download": 1769717044.049888,
+    "last_download_dt": "2026-01-29T21:04:04"
+  }
+}
